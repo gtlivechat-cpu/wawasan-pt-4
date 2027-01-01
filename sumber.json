@@ -50,24 +50,36 @@
       "article": "w-takarir-100006",
       "sources": [
         [
-          "Captions/Subtitles | Web Accessibility Initiative (WAI) | W3C",
-          "https://www.w3.org/WAI/media/av/captions/"
+          "Shift times - Aegisub",
+          "https://aegisub.org/docs/latest/shift_times/"
         ],
         [
-          "Transcribing Audio to Text | Web Accessibility Initiative (WAI) | W3C",
-          "https://www.w3.org/WAI/media/av/transcribing/"
+          "Timing subtitles to audio - Aegisub",
+          "https://aegisub.org/docs/latest/timing/"
         ],
         [
-          "Transcripts | Web Accessibility Initiative (WAI) | W3C",
-          "https://www.w3.org/WAI/media/av/transcripts/"
+          "mkvmerge -- Merge multimedia streams into a Matroska file",
+          "https://mkvtoolnix.download/doc/mkvmerge.html"
         ],
         [
           "WebVTT: The Web Video Text Tracks Format",
           "https://www.w3.org/TR/webvtt1/"
         ],
         [
-          "Understanding Success Criterion 1.2.2: Captions (Prerecorded) | WAI | W3C",
-          "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html"
+          "Web Video Text Tracks Format (WebVTT) - Web APIs | MDN",
+          "https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API/Web_Video_Text_Tracks_Format"
+        ],
+        [
+          "HTMLMediaElement: currentTime property - Web APIs | MDN",
+          "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime"
+        ],
+        [
+          "HTMLMediaElement: playbackRate property - Web APIs | MDN",
+          "https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/playbackRate"
+        ],
+        [
+          "Exporting Subtitles - Aegisub",
+          "https://aegisub.org/docs/latest/exporting/"
         ]
       ]
     },
