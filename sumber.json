@@ -1,0 +1,133 @@
+{
+  "volume": 4,
+  "date": "2027-01-01",
+  "info": {
+    "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
+    "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
+    "ms": "Pemilihan, pengiraan dan penyesuaian lima bahasa. Setiap rencana menyatakan sumber dalam bahagian kaedah. Pakej JSON mengandungi data zlib dalam Base64.",
+    "fr": "Sélection, calculs et adaptation en cinq langues. Chaque article cite ses sources dans la partie méthode. Les fichiers JSON contiennent des données zlib encodées en Base64.",
+    "es": "Selección, cálculos y adaptación en cinco idiomas. Las fuentes se citan en el apartado de método. Los paquetes JSON contienen datos zlib codificados en Base64."
+  },
+  "records": [
+    {
+      "id": [
+        100005,
+        100005
+      ],
+      "article": "w-nol-csv-100005",
+      "sources": [
+        [
+          "Keeping leading zeros and large numbers | Microsoft Support",
+          "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers"
+        ],
+        [
+          "Import or export text (.txt or .csv) files | Microsoft Support",
+          "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files"
+        ],
+        [
+          "Applied Steps - Power Query | Microsoft Learn",
+          "https://learn.microsoft.com/en-us/power-query/applied-steps"
+        ],
+        [
+          "Power Query Text/CSV connector - Power Query | Microsoft Learn",
+          "https://learn.microsoft.com/en-us/power-query/connectors/text-csv"
+        ],
+        [
+          "Text Import",
+          "https://help.libreoffice.org/latest/en-US/text/shared/00/00000208.html"
+        ],
+        [
+          "IETF · RFC 4180, Common Format and MIME Type for Comma-Separated Values (CSV) Files",
+          "https://www.rfc-editor.org/rfc/rfc4180.txt"
+        ]
+      ]
+    },
+    {
+      "id": [
+        100006,
+        100006
+      ],
+      "article": "w-takarir-100006",
+      "sources": [
+        [
+          "Captions/Subtitles | Web Accessibility Initiative (WAI) | W3C",
+          "https://www.w3.org/WAI/media/av/captions/"
+        ],
+        [
+          "Transcribing Audio to Text | Web Accessibility Initiative (WAI) | W3C",
+          "https://www.w3.org/WAI/media/av/transcribing/"
+        ],
+        [
+          "Transcripts | Web Accessibility Initiative (WAI) | W3C",
+          "https://www.w3.org/WAI/media/av/transcripts/"
+        ],
+        [
+          "WebVTT: The Web Video Text Tracks Format",
+          "https://www.w3.org/TR/webvtt1/"
+        ],
+        [
+          "Understanding Success Criterion 1.2.2: Captions (Prerecorded) | WAI | W3C",
+          "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        100007,
+        100007
+      ],
+      "article": "w-isbn-buku-100007",
+      "sources": [
+        [
+          "What is an ISBN? | International ISBN Agency",
+          "https://www.isbn-international.org/content/what-isbn/10"
+        ],
+        [
+          "ISBN assignment | International ISBN Agency",
+          "https://www.isbn-international.org/content/isbn-assignment"
+        ],
+        [
+          "International ISBN Agency · ISBN Users’ Manual, 7th edition",
+          "https://www.isbn-international.org/sites/default/files/ISBN%20International%20Users%20Manual%20-%207th%20edition_absolutely_final.docx"
+        ],
+        [
+          "EPUB Accessibility 1.1",
+          "https://www.w3.org/TR/epub-a11y-11/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        100008,
+        100008
+      ],
+      "article": "w-diagram-akor-100008",
+      "sources": [
+        [
+          "Reading Chord Diagrams, Fretboard Patterns, and Rhythm Charts - Guitar Lesson World",
+          "https://www.guitarlessonworld.com/lessons/reading-chord-diagrams-fretboard-patterns-and-rhythm-charts/"
+        ],
+        [
+          "How to read a chord chart (chord diagram)",
+          "https://www.guitar-chord.org/how-to-read-chord-charts.html"
+        ],
+        [
+          "How to Play the Acoustic Guitar：Time to master tuning - Musical Instrument Guide - Yamaha Corporation",
+          "https://www.yamaha.com/en/musical_instrument_guide/acoustic_guitar/play/play002.html"
+        ],
+        [
+          "Guitar D chord - diagrams and theory",
+          "https://www.guitar-chord.org/d-maj.html"
+        ],
+        [
+          "Learn how to use right fingerings for guitar chords",
+          "https://www.guitar-chord.org/how-to-place-the-fingers.html"
+        ],
+        [
+          "Trivia：Why do the spaces between frets grow narrower down the neck? - Musical Instrument Guide - Yamaha Corporation",
+          "https://www.yamaha.com/en/musical_instrument_guide/acoustic_guitar/trivia/trivia005.html"
+        ]
+      ]
+    }
+  ]
+}
